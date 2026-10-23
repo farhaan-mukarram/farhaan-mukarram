@@ -22,12 +22,21 @@ Recently completed an MSc in AI, gaining practical experience in building LLM-po
 - Explored the effect of refined and structured prompting on model performance for a small LLM, evaluating results both qualitatively and quantitatively.
 - Fine-tuned models using Supervised Fine-Tuning (SFT) and Reinforcement Learning (GRPO) on maths word problems; observed that SFT alone outperformed SFT+GRPO by 2% on the reasoning benchmark. -->
 
+
+**Text-to-SQL Agent**
+
+![PYTHON](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue) ![LANGGRAPH](https://img.shields.io/badge/LangGraph-000000?style=for-the-badge&logo=langchain&logoColor=white) ![OLLAMA](https://img.shields.io/badge/OLLAMA-000000?style=for-the-badge&logo=ollama&logoColor=white) ![SQLITE](https://img.shields.io/badge/SQLITE-07A594?style=for-the-badge&logo=sqlite&logoColor=white)
+- Built a LangGraph agent with tool calling that inspects SQLite schemas, generates SQL, and validates queries via an SQL expert node, running locally on Gemma-4-E4B via Ollama.
+- Evaluated the agent on a the spider text-to-SQL benchmark, obtaining an accuracy of 64.1\% on 1000+ queries and 20 databases.
+
 **Mini Wikipedia RAG**
 
 ![PYTHON](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue) ![CHROMADB](https://img.shields.io/badge/Chroma-FF6446?style=for-the-badge)![TRANSFORMERS](https://img.shields.io/badge/transformers-FFD21E?style=for-the-badge&logo=huggingface&color=gray)
 - Built a retrieval-augmented generation (RAG) question-answering pipeline on a public mini Wikipedia dataset (918 questions) using Chroma dense retrieval (all-MiniLM-L6-v2 embeddings, top-5) with Qwen3-4B as the generator.
 - Raised LLM-judged accuracy by 33 percentage points (47.4% to 80.2%) over a non-retrieval baseline under deterministic decoding, with answers graded by a separate LLM (Gemma-4-E4B).
 - Analysed and categorised 50 randomly sampled failures into retrieval errors, generation errors, annotation errors, vague questions and judge errors, and evaluated cross-encoder reranking (ms-marco-MiniLM-L6-v2, top-10 to top-5), which gave no significant gain (80.0% vs 80.2%).
+
+
 
 **AI Support Intent Classifier**
 
