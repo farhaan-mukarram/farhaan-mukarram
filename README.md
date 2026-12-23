@@ -25,33 +25,33 @@ Recently completed an MSc in Artificial Intelligence at the University of Edinbu
 - Fine-tuned the model with Supervised Fine-Tuning (SFT) and Reinforcement Learning (GRPO) on maths word problems, finding SFT alone outperformed SFT+GRPO by 2% on the reasoning benchmark.
 -->
 
-**Text-to-SQL Agent**
+[**Text-to-SQL Agent**](https://github.com/farhaan-mukarram/spider-text-to-sql-agent)
 
 ![PYTHON](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue) ![LANGGRAPH](https://img.shields.io/badge/LANGGRAPH-000000?style=for-the-badge&logo=langchain&logoColor=white) ![OLLAMA](https://img.shields.io/badge/OLLAMA-000000?style=for-the-badge&logo=ollama&logoColor=white) ![SQLITE](https://img.shields.io/badge/SQLITE-07A594?style=for-the-badge&logo=sqlite&logoColor=white)
 - Built a LangGraph agent with tool calling that inspects SQLite schemas, generates SQL, and validates queries via an SQL expert node, running locally on Gemma-4-E4B via Ollama.
 - Evaluated the agent on the Spider text-to-SQL benchmark, achieving 64.1% accuracy on 1,000+ queries across 20 databases.
 
-**Mini Wikipedia RAG**
+[**Mini Wikipedia RAG**](https://github.com/farhaan-mukarram/rag-mini-wikipedia)
 
 ![PYTHON](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue) ![CHROMADB](https://img.shields.io/badge/CHROMA-FF6446?style=for-the-badge) ![TRANSFORMERS](https://img.shields.io/badge/TRANSFORMERS-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 - Built a retrieval-augmented generation (RAG) question-answering pipeline on a public mini Wikipedia dataset (918 questions) using Chroma dense retrieval (all-MiniLM-L6-v2 embeddings, top-5) with Qwen3-4B as the generator.
 - Raised LLM-judged accuracy by 33 percentage points (47.4% to 80.2%) over a non-retrieval baseline under deterministic decoding, with answers graded by a separate LLM (Gemma-4-E4B).
 - Analysed and categorised 50 randomly sampled failures into retrieval errors, generation errors, annotation errors, vague questions and judge errors, and evaluated cross-encoder reranking (ms-marco-MiniLM-L6-v2, top-10 to top-5), which gave no significant gain (80.0% vs 80.2%).
 
-**AI Support Ticket Classifier**
+[**AI Support Ticket Classifier**](https://github.com/farhaan-mukarram/ai-support-ticket-classifier)
 
 ![PYTHON](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue) ![FASTAPI](https://img.shields.io/badge/FASTAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![OLLAMA](https://img.shields.io/badge/OLLAMA-000000?style=for-the-badge&logo=ollama&logoColor=white) ![SQLITE](https://img.shields.io/badge/SQLITE-07A594?style=for-the-badge&logo=sqlite&logoColor=white)
 - Benchmarked zero-shot Natural Language Inference (BART) against LLM-based classification (Qwen 2B) for customer support tickets, across 20+ intent categories on 1,000 tickets from a public dataset.
 - The LLM more than doubled F1 (0.72 vs 0.33) at a modest latency cost (329ms vs 221ms).
 - Built a FastAPI service around the LLM classifier with Pydantic-validated structured outputs, SQLite persistence and Slack alerts for tickets that need human review.
 
-**AI-powered Walking Tour**
+[**AI-powered Walking Tour**](https://github.com/farhaan-mukarram/edinguide-ai)
 
 ![REACT](https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![NEXT.JS](https://img.shields.io/badge/NEXT.JS-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![TYPESCRIPT](https://img.shields.io/badge/TYPESCRIPT-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![TAILWINDCSS](https://img.shields.io/badge/TAILWINDCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white) ![VERCEL](https://img.shields.io/badge/VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white)
 - Designed and built an AI-powered personalised walking tour generator for Edinburgh from scratch, focusing on a clean interface for real-time exploration.
 - Developed the entire frontend using React and TypeScript, paying close attention to layout, responsiveness and UX flow.
 
-**Nuclei Image Patch Classification**
+[**Nuclei Image Patch Classification**](https://github.com/farhaan-mukarram/nuclei-classification)
 
 ![PYTHON](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue) ![PYTORCH](https://img.shields.io/badge/PYTORCH-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![OPENCV](https://img.shields.io/badge/OPENCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![NUMPY](https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white)
 - Developed a VGGNet-inspired Convolutional Neural Network (CNN) to classify image patches, improving baseline accuracy by 4%.
